@@ -11,7 +11,7 @@
     {
     "success": true,
     "msg": "SUCCESS",
-    "data": "[{\"type\":1,\"template\":\"尊敬的*医生，s就可以获得s的资格。\"}]",
+    "data": "[{\"type\":1,\"template\":\"尊敬的*医生，$$就可以获得$$的资格。\",\"required\":\"name\"}]",
     "code": 200,
     "cause": null
     }
