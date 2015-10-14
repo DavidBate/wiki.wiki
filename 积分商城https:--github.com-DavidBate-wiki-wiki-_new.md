@@ -16,12 +16,12 @@
 
 > id:商品id <br />
 > title:商品title <br />
-> cost:价格
-> iconForCost:价格后面的icon
-> type:商品类型（1：话费充值，2：流量充值，3：加油卡）
-> icon:商品缩略图
-> relativeLocation:商品在模板上的位置
-> templateId:模板Id
+> cost:价格<br />
+> iconForCost:价格后面的icon<br />
+> type:商品类型（1：话费充值，2：流量充值，3：加油卡）<br />
+> icon:商品缩略图<br />
+> relativeLocation:商品在模板上的位置<br />
+> templateId:模板Id<br />
 
 ## 2 获取商品详细
 
