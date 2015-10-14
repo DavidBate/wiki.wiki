@@ -8,11 +8,12 @@
 
 * 接口返回示例 
     {
-"success": true,
-"data": "[{id:1,title:'100元话费',subTitle:'待定',cost:'80',kv:'{iconForCost:'http://***.png'}',equals:'待定',type:'1',icon:'http://***.png',templateId:'1',relativeLocation:'1'}]",
-"msg": null,
-"status": 200
-}
+    "success": true,
+    "data": "[{id:1,title:'100元话费',subTitle:'待   定',cost:'80',kv:'{iconForCost:'http://***.png'}',equals:'待 定',type:'1',icon:'http://***.png',templateId:'1',relativeLocation:'1'}]",
+    "msg": null,
+    "status": 200
+    }
+
 id:商品id
 title:商品title
 cost:价格
