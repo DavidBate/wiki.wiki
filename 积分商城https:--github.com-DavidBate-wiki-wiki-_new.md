@@ -6,7 +6,7 @@
 
 * 接口请求参数 token
 
-* 接口返回示例 
+* 接口返回示例 <br />
     `{
     "success": true,
     "data": "[{id:1,title:'100元话费',subTitle:'待   定',cost:'80',kv:'{iconForCost:'http://***.png'}',equals:'待 定',type:'1',icon:'http://***.png',templateId:'1',relativeLocation:'1'}]",
