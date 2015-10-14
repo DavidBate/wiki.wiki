@@ -14,8 +14,8 @@
     "status": 200
     }`
 
-> id:商品id
-> title:商品title
+> id:商品id <br />
+> title:商品title <br />
 > cost:价格
 > iconForCost:价格后面的icon
 > type:商品类型（1：话费充值，2：流量充值，3：加油卡）
